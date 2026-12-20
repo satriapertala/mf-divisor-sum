@@ -40,6 +40,8 @@ def _is_prime(n):
         d //= 2
         r += 1
     for a in _MR_BASES:
+        if a % n == 0:
+            continue
         x = pow(a, d, n)
         if x == 1 or x == n - 1:
             continue
